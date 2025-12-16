@@ -1,0 +1,8 @@
+{
+	"name": "dadjokes",
+	"main": "src/index.js",
+	"compatibility_date": "2025-12-16",
+	"observability": {
+		"enabled": true,
+	},
+}
